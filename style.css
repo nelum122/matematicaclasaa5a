@@ -1,0 +1,10 @@
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#ffe259,#ffa751);height:100vh;display:flex;justify-content:center;align-items:center;color:#333}
+.hidden{display:none}
+#startScreen,#endScreen{text-align:center}
+button{padding:12px 28px;font-size:18px;border:none;border-radius:25px;background:#fff;color:#333;cursor:pointer;margin:10px}
+#game{background:#fff;border-radius:20px;padding:30px;max-width:600px;width:90%;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+#timer,#score{font-size:24px;margin:0 15px}
+#questionBox{font-size:22px;margin-bottom:20px}
+.answerBtn{width:100%;margin:8px 0;padding:12px;font-size:18px;background:#e0f7fa;border:none;border-radius:12px;cursor:pointer}
+.answerBtn:hover{background:#80deea}
+#playerName,#saveBtn{display:none}

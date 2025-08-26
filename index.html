@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>MathQuiz 30s</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="startScreen">
+  <h1>MathQuiz 30s</h1>
+  <button id="startBtn">START</button>
+  <button id="muteBtn">🔊</button>
+</div>
+
+<div id="game" class="hidden">
+  <div id="topBar">
+    <span id="timer">30</span>s
+    <span id="score">0</span> puncte
+  </div>
+  <div id="questionBox"></div>
+  <div id="answers"></div>
+</div>
+
+<div id="endScreen" class="hidden">
+  <h2>Joc terminat!</h2>
+  <p id="finalScore"></p>
+  <input id="playerName" placeholder="Numele tău">
+  <button id="saveBtn">Salvează scor</button>
+  <ol id="leaderboard"></ol>
+  <button onclick="location.reload()">Joacă din nou</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
